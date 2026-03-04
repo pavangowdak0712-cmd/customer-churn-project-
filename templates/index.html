@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Churn Prediction</title>
+</head>
+<body>
+    <h2>Customer Churn Prediction System</h2>
+
+    <form action="/predict" method="post">
+        <label>Tenure:</label>
+        <input type="number" name="tenure" required><br><br>
+
+        <label>Monthly Charges:</label>
+        <input type="number" step="any" name="monthly_charges" required><br><br>
+
+        <label>Total Charges:</label>
+        <input type="number" step="any" name="total_charges" required><br><br>
+
+        <label>Contract Type:</label>
+        <select name="contract">
+            <option value="0">Month-to-month</option>
+            <option value="1">One year</option>
+            <option value="2">Two year</option>
+        </select><br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+
+</body>
+</html>

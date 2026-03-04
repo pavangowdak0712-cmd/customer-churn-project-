@@ -1,0 +1,11 @@
+tenure,MonthlyCharges,TotalCharges,Contract,Churn
+1,29.85,29.85,Month-to-month,Yes
+34,56.95,1889.5,One year,No
+2,53.85,108.15,Month-to-month,Yes
+45,42.30,1840.75,Two year,No
+8,70.70,566.5,Month-to-month,Yes
+22,89.10,1969.6,One year,No
+10,29.75,301.9,Month-to-month,Yes
+28,104.80,3046.05,Two year,No
+5,49.95,249.75,Month-to-month,Yes
+60,99.65,5989.5,Two year,No
